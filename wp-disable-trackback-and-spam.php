@@ -6,7 +6,7 @@ namespace ValkemediaDisableTrackbackSpam;
 Plugin Name: Valkemedia Disable trackback & spam
 Plugin URI: https://valkemedia.nl/
 Description: Disable comments, trackback & spam on all pages/post-types. Remove wp_generator tag from wp theme.
-Version: 1.0.7
+Version: 1.0.9
 Update URI: https://github.com/wimwam/wp-disable-trackback-and-spam
 Author: Wiebe-Jan Valkema
 Author URI: https://valkemedia.nl/
@@ -32,7 +32,7 @@ class valkemedia_disable_trackback_and_spam
         new GitHubUpdater(
             'wimwam/wp-disable-trackback-and-spam',
             plugin_basename(__FILE__),
-            '1.0.7',
+            '1.0.9',
             'wp-disable-trackback-and-spam'
         );
 
