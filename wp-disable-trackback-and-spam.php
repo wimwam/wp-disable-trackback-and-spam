@@ -79,6 +79,11 @@ class valkemedia_disable_trackback_and_spam
                 remove_action('admin_bar_menu', 'wp_admin_bar_comments_menu', 60);
             }
         });
+        // Disable plugins auto-update email notifications .
+        add_filter( 'auto_plugin_update_send_email', '__return_false' );
+
+        // Disable themes auto-update email notifications.
+        add_filter( 'auto_theme_update_send_email', '__return_false' );
     }
 }
 
